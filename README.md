@@ -1,6 +1,9 @@
 # Yii2 UUID Behavior
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-uuid-validator/version)](https://packagist.org/packages/horat1us/yii2-uuid-validator)
+[![Total Downloads](https://poser.pugx.org/horat1us/yii2-uuid-validator/downloads)](https://packagist.org/packages/horat1us/yii2-uuid-validator)
 [![Test & Lint](https://github.com/horat1us-oss/yii2-uuid-validator/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-uuid-validator/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/Horat1us/yii2-uuid-validator/branch/master/graph/badge.svg)](https://codecov.io/gh/Horat1us/yii2-uuid-validator)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-uuid-validator/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-uuid-validator)
+[![License](https://poser.pugx.org/horat1us/yii2-uuid-validator/license)](https://packagist.org/packages/horat1us/yii2-uuid-validator)
 
 Simple validator that uses [ramsey/uuid](https://github.com/ramsey/uuid) to validate UUID in models etc.
 
